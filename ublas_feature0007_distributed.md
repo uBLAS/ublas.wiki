@@ -18,3 +18,8 @@ auto    world = make_shared< mpi::communicator >( );
 // Setup an ublas::distriburted controller
 auto  cntrl =   make_shared<ublas::distributed::controller>( env, world ); 
 ```
+
+If using only one controller:
+```c++
+auto  cntrl = make_shared<ublas::distributed::controller>(); 
+```
