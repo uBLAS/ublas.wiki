@@ -12,5 +12,8 @@ ublas_feature0003_directory_structure_update : ***DONE** in ublas_develop
 
 [[ublas_feature0004_fast_matrix_multiplication]]: Fast matrix - matrix multiplication 
 
+ublas_feature0005_algorithms_infrastructure : Algorithms infrastructure
+
+
 
 
