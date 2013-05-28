@@ -16,7 +16,7 @@ General guidelines:
 ---
 For a bugfix or a feature to be acceptable into the uBLAS source code it must:
 
-1. Have appropriate regression tests. A good example can be found at https://github.com/uBLAS/ublas/blob/ublas_develop/test/test_assignment.cpp
+1. Have appropriate regression tests. A good example can be found at https://github.com/uBLAS/ublas/blob/ublas_develop/test/test_assignment.cpp. A test/test_xxx.cpp file is probably the start of any new feature development.
 2. Performs on par or better than the respective feature of a high performance library (Intel MKL, ACML, Eigen3, GotoBLAS)
 
 
