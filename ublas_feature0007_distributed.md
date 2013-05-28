@@ -54,4 +54,6 @@ fetch( a(3), v );   //operator () is a lazy operator and fetches global elements
 ublas::vector<double> d(20000);
 for (auto i = 0; i!=100; i++) 
    d[ i ] = a( rand() % a.size() ); // The local element i will be set to the value of a random element
+
+cntrl.flush()   // this will set v to a(3) and fill d with a random sequence of elements of a 
 ```
