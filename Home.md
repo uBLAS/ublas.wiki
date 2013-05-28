@@ -8,7 +8,7 @@ Branches:
 
 [[ublas_feature0002_matrix_view]]: Shallow dense matrix view
 
-[[ublas_feature0004_fast_matrix_product]]: Fast matrix - matrix multiplication 
+[[ublas_feature0004_fast_matrix_multiplication]]: Fast matrix - matrix multiplication 
 
 
 
