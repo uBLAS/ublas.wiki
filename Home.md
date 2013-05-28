@@ -12,6 +12,9 @@ http://www.guwi17.de/ublas/index.html
  
 http://www.guwi17.de/ublas/examples/
 
+General guidelines:
+---
+1. Add appropriate regression tests as shown in https://github.com/uBLAS/ublas/blob/ublas_develop/test/test_assignment.cpp
 
 Branches:
 ------
