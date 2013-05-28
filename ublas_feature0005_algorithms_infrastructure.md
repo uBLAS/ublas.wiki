@@ -13,6 +13,7 @@ algorithm
 ...
 
 Resources:
+
 https://github.com/sguazt/boost-ublasx/tree/master/boost/numeric/ublasx/operation
 
 https://github.com/viennacl/viennacl-dev/tree/master/viennacl/linalg
