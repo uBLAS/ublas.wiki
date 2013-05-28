@@ -64,3 +64,36 @@ Other interface elements:
 
 ublas::distributed::vector<double, ublas::distributed::cyclic>   e( cntrl, 20000); // The default policy is block 
 ```
+
+Conceptual implementation:
+---
+```c++
+
+/! The controller deals with lazy communication operations dispatch.
+class controller {
+    explicit controller() {
+        if ( !mpi::environment::initialized() )
+            // throw() // Some MPI implementations can be initialized without arguments. We don't allow that atm
+
+        env_ =      make_shared< mpi::environment >( ); // The mpi environment will have be already initialized
+        world_ =    make_shared< mpi::communicator >( );
+    }
+
+    controller(int &, char **&, bool = true) {
+        if ( !mpi::environment::initialized() ) { // TODO Race issues here? Maybe request from boost::mpi init to be atomic
+            env =       make_shared<mpi::environment>( argc, argv );
+        } else {
+           // throw(); // Cannot initialize with provided arguments, already initialized
+        }
+       world_ =    make_shared< mpi::communicator >( );
+    }
+
+    std::shared_ptr< mpi::environment > environment()   { return env_; }
+
+    std::shared_ptr< mpi::world >       communicator()  { return comm_; }
+
+private:
+    std::shared_ptr< mpi::environment >     env_;
+    std::shared_ptr< mpi::communicator >    comm_;
+}; 
+```
