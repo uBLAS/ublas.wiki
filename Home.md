@@ -22,17 +22,17 @@ For a bugfix or a feature to be acceptable into the uBLAS source code it must:
 
 Branches:
 ------
-[[ublas_feature0001_vector_view]]: Shallow dense vector view 
+* [[ublas_feature0001_vector_view]]: Shallow dense vector view 
 
-[[ublas_feature0002_matrix_view]]: Shallow dense matrix view
+* [[ublas_feature0002_matrix_view]]: Shallow dense matrix view
 
-ublas_feature0003_directory_structure_update : **DONE** in ublas_develop
+* ublas_feature0003_directory_structure_update : **DONE** in ublas_develop
 
-[[ublas_feature0004_fast_matrix_multiplication]]: Fast matrix - matrix multiplication 
+* [[ublas_feature0004_fast_matrix_multiplication]]: Fast matrix - matrix multiplication 
 
-[[ublas_feature0005_algorithms_infrastructure]] : Algorithms infrastructure
+* [[ublas_feature0005_algorithms_infrastructure]] : Algorithms infrastructure
 
-[[ublas_feature0006_c_blas_interface]] : uBLAS C interface for BLAS routines
+* [[ublas_feature0006_c_blas_interface]] : uBLAS C interface for BLAS routines
 
 [[ublas_feature0007_distributed]]: Distributed uBLAS
 
