@@ -1,10 +1,15 @@
-Create the infrastructure for the development of various mathematical algorithms. This is expected to be the place where most contributors will want to get involved with.
+Create the infrastructure for the development of various mathematical algorithms. This is expected to be the place where most contributors will want to get involved with. Provide a basic example that dispatches to to appropriate algorithm based on container type.
 
 Suggested names for the algorithms folder:
+
 operation
+
 mathlib
+
 math
+
 algorithm
+
 ...
 
 Resources:
