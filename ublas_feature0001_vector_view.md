@@ -1,4 +1,6 @@
-A ```vector_view``` is a shallow container that can be used to represent vector data. A shallow container doesn't own the data it is referring to. It can only modify the values of this data
+A ```vector_view``` is a shallow container that can be used to represent vector data. A shallow container doesn't own the data it is referring to. It can only modify the values of this data.
+
+See also: [ublas_feature0002_matrix_view]
 
 Planned interface:
 ----
