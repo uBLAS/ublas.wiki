@@ -3,7 +3,7 @@ A ```vector_view``` is a shallow container that can be used to represent vector 
 See also: [[ublas_feature0002_matrix_view]]
 
 Planned interface:
-====
+----
 ```c++
 double *p = ...; // p is a pointer to some array in memory
 ublas::vector_view<double> v(p, 1000); // Define a view of 1000 double elements
@@ -14,6 +14,6 @@ for (auto i=0; i!=v.size(); i++)
 ```
 
 Branch source code:
-====
+----
 https://github.com/uBLAS/ublas/tree/ublas_feature0001_vector_view
 
