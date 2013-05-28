@@ -1,5 +1,7 @@
 A ```vector_view``` is a shallow container that can be used to represent vector data. A shallow container doesn't own the data it is referring to. It can only modify the values of this data.
 
+An example implementation of a sparse view can be found here: https://github.com/uBLAS/ublas/blob/master/include/boost/numeric/ublas/experimental/sparse_view.hpp
+
 See also: [[ublas_feature0002_matrix_view]]
 
 Planned interface:
