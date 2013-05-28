@@ -4,7 +4,7 @@ This is the uBLAS development wiki that is used for exchange of ideas, developme
 
 Guidelines:
 ===
-Depending on your familiarity with uBLAS you may want to consult the effective uBLAS wiki and Gunter Winkler's examples for good practices:
+Depending on your familiarity with uBLAS you may want to consult the effective uBLAS wiki and Gunter Winkler's examples:
 
 http://www.crystalclearsoftware.com/cgi-bin/boost_wiki/wiki.pl?Effective_UBLAS
 
