@@ -4,6 +4,8 @@ The view aids in integrating uBlas with existing code bases and provides a frien
 
 For example you may have a matrix of vertices, used to plot some surface on OpenGL. Your 3D engine can keep them in a buffer in memory and by using a matrix view you can manipulate them using uBLAS algorithms without copying the data back and forth.
 
+An example implementation of a sparse view can be found here: https://github.com/uBLAS/ublas/blob/master/include/boost/numeric/ublas/experimental/sparse_view.hpp
+
 Planned interface:
 ----
 ```c++
