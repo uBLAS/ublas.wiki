@@ -57,3 +57,10 @@ for (auto i = 0; i!=100; i++)
 
 cntrl.flush()   // this will set v to a(3) and fill d with a random sequence of elements of a 
 ```
+Other interface elements:
+---
+```c++
+// Choosing distribution policy:
+
+ublas::distributed::vector<double, ublas::distributed::cyclic>   e( cntrl, 20000); // The default policy is block 
+```
