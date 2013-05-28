@@ -34,8 +34,8 @@ Branches:
 
 * [[ublas_feature0006_c_blas_interface]] : uBLAS C interface for BLAS routines
 
-[[ublas_feature0007_distributed]]: Distributed uBLAS
+* [[ublas_feature0007_distributed]]: Distributed uBLAS
 
-[[ublas_feature0008_quickbook_documentation]]: Tutorial documentation
+* [[ublas_feature0008_quickbook_documentation]]: Tutorial documentation
 
 
