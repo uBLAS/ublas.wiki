@@ -14,7 +14,11 @@ http://www.guwi17.de/ublas/examples/
 
 General guidelines:
 ---
-1. Add appropriate regression tests as shown in https://github.com/uBLAS/ublas/blob/ublas_develop/test/test_assignment.cpp
+For a bugfix or a feature to be acceptable into the uBLAS source code it must:
+
+1. Have appropriate regression tests. A good example can be found at https://github.com/uBLAS/ublas/blob/ublas_develop/test/test_assignment.cpp
+2. Performs on par or is better than one high performance library (Intel MKL, ACML, Eigen3, GotoBLAS)
+
 
 Branches:
 ------
