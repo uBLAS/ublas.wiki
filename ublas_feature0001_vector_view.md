@@ -1,6 +1,6 @@
 A ```vector_view``` is a shallow container that can be used to represent vector data. A shallow container doesn't own the data it is referring to. It can only modify the values of this data.
 
-See also: [ublas_feature0002_matrix_view]
+See also: [[ublas_feature0002_matrix_view]]
 
 Planned interface:
 ====
@@ -15,5 +15,5 @@ for (auto i=0; i!=v.size(); i++)
 
 Branch source code:
 ====
-[https://github.com/uBLAS/ublas/tree/ublas_feature0001_vector_view]
+https://github.com/uBLAS/ublas/tree/ublas_feature0001_vector_view
 
