@@ -2,7 +2,7 @@ This is the ublas distributed project for GSOC 2013.
 
 Planned interface:
 ---
-```C++
+```c++
 Conceptual ublas::distributed interace:
 // =============================================================
 using   std::make_shared;
