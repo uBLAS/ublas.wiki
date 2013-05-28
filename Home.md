@@ -1,7 +1,18 @@
 uBLAS development wiki
 ----
 This is the uBLAS development wiki that is used for exchange of ideas, development management and task planning.
+
+Guidelines:
+===
+Depending on your familiarity with uBLAS you may want to consult the effective uBLAS wiki and Gunter Winkler's examples for good practices:
+
+http://www.crystalclearsoftware.com/cgi-bin/boost_wiki/wiki.pl?Effective_UBLAS
+
+http://www.guwi17.de/ublas/index.html
  
+http://www.guwi17.de/ublas/examples/
+
+
 Branches:
 ------
 [[ublas_feature0001_vector_view]]: Shallow dense vector view 
