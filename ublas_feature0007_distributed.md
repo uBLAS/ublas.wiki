@@ -1,6 +1,9 @@
 This is the ublas distributed project for GSOC 2013. 
 
 Planned interface:
+===
+
+Initialization:
 ---
 ```c++
 
@@ -23,8 +26,9 @@ If using only one controller:
 ```c++
 auto  cntrl = make_shared<ublas::distributed::controller>(); 
 ```
-
-Basic example:
+Basic interface:
+---
+Local access:
 ```c++
 ublas::distributed::vector<double>  a( cntrl, 20000 ), b( cntrl, 20000 ), c( cntrl, 20000 );
 
@@ -35,4 +39,19 @@ for (auto i = 0; i !=a.local_size(); i++)
     c[i] = 3 * c.global(i) ; // global(i) returns the global index of the local index i
 
 a = 2 * b + 4 * c; // This will execute immediately on all processors. 
+```
+
+Local and global access:
+```c++
+// operator () is a lazy operator and fetches global elements
+// Such operations are cached and will be executed upon flushing the controller
+
+// Fetch to a POD
+double v;
+fetch( a(3), v );   //operator () is a lazy operator and fetches global elements 
+
+// Fetch to a local vector
+ublas::vector<double> d(20000);
+for (auto i = 0; i!=100; i++) 
+   d[ i ] = a( rand() % a.size() ); // The local element i will be set to the value of a random element
 ```
