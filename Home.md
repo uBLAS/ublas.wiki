@@ -34,6 +34,8 @@ ublas_feature0003_directory_structure_update : **DONE** in ublas_develop
 
 [[ublas_feature0006_c_blas_interface]] : uBLAS C interface for BLAS routines
 
-[[ublas_feature0007_distributed]]: Distributed ublas
+[[ublas_feature0007_distributed]]: Distributed uBLAS
+
+[[ublas_feature0008_quickbook_documentation]]: Tutorial documentation
 
 
