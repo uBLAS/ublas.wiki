@@ -4,6 +4,24 @@ This is the uBLAS development wiki that is used for exchange of ideas, developme
 
 Guidelines:
 ===
+
+Compiling the benchmarks and unit tests:
+---
+NOT YET WORKING BECAUSE OF THE GITHUB TRANSITION
+```bash
+git clone https://github.com/boostorg/boost modular-boost 
+cd modular-boost/libs/numeric
+git clone https://github.com/uBLAS/ublas.git
+cd ../../tools
+git clone https://github.com/boostorg/build.git
+cd build/v2
+./bootstrap.sh
+#copy b2 to a path location
+rm ../../../Jamroot.jam
+```
+
+uBLAS resources:
+---
 Depending on your familiarity with uBLAS you may want to consult the effective uBLAS wiki and Gunter Winkler's examples:
 
 http://www.crystalclearsoftware.com/cgi-bin/boost_wiki/wiki.pl?Effective_UBLAS
@@ -38,5 +56,4 @@ Branches:
 
 * [[ublas_feature0008_quickbook_documentation]]: Tutorial documentation
 
-* [[ublas_feature0009_general_indirect_containers]]: Support general indirect containers
 
