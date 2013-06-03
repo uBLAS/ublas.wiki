@@ -38,4 +38,5 @@ Branches:
 
 * [[ublas_feature0008_quickbook_documentation]]: Tutorial documentation
 
+* [[ublas_feature0009_general_indirect_containers]]: Support general indirect containers
 
