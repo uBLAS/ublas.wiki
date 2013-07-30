@@ -20,7 +20,17 @@ cd build/v2
 cd ../../../libs/numeric/ublas/test/
 b2
 ```
-
+Fetching from upstream (boostorg/uBLAS):
+---
+Those instructions apply only to core uBlas developers and is a facility to get any changes that might happen ( that shouldn't) on the boostorg/ublas repo.
+```
+# First create an upstream remote:
+git remote add ublas_upstream https://github.com/boostorg/ublas
+# Fetch from upstream to master:
+git fetch ublas_upstream
+# Merge to master:
+git merge ublas_upstream/master
+```
 uBLAS resources:
 ---
 Depending on your familiarity with uBLAS you may want to consult the effective uBLAS wiki and Gunter Winkler's examples:
