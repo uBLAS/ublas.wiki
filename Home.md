@@ -7,7 +7,7 @@ Guidelines:
 
 Compiling the benchmarks and unit tests:
 ---
-NOT YET WORKING BECAUSE OF THE GITHUB TRANSITION
+
 ```bash
 git clone https://github.com/boostorg/boost modular-boost 
 cd modular-boost/libs/numeric
