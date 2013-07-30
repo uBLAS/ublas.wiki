@@ -73,5 +73,5 @@ Branches:
 
 * [[ublas_bugfix0001_fix_tests]]: Test suite lifting (continuing effort)
 
-* [[ublas_bugfix0002_fix_banded_tc7549]: Banded matrix layout correction.
+* [[ublas_bugfix0002_fix_banded_tc7549]]: Banded matrix layout correction.
 
