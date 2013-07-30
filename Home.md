@@ -69,4 +69,7 @@ Branches:
 
 * [[ublas_feature0008_quickbook_documentation]]: Tutorial documentation
 
+* [[ublas_feature0010_ide_dev_support]]: IDE support for the uBLAS developers
+
+* [[ublas_bugfix0001_fix_tests]]: Test suite lifting
 
