@@ -17,7 +17,8 @@ git clone https://github.com/boostorg/build.git
 cd build/v2
 ./bootstrap.sh
 #copy b2 to a path location
-rm ../../../Jamroot.jam
+cd ../../../libs/numeric/ublas/test/
+b2
 ```
 
 uBLAS resources:
