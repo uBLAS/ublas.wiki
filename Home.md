@@ -71,5 +71,7 @@ Branches:
 
 * [[ublas_feature0010_ide_dev_support]]: IDE support for the uBLAS developers
 
-* [[ublas_bugfix0001_fix_tests]]: Test suite lifting
+* [[ublas_bugfix0001_fix_tests]]: Test suite lifting (continuing effort)
+
+* [[ublas_bugfix0002_fix_banded_tc7549]: Banded matrix layout correction.
 
