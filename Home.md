@@ -18,7 +18,7 @@ cd build/v2
 ./bootstrap.sh
 #copy b2 to a path location
 cd ../../../libs/numeric/ublas/test/
-b2
+b2 include=../include
 ```
 Fetching from upstream (boostorg/uBLAS):
 ---
