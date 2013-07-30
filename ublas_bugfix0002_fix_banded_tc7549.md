@@ -11,4 +11,4 @@ http://www.netlib.org/lapack/lug/node124.html
 
 Branch source code:
 ----
-https://github.com/uBLAS/ublas/tree/ublas_bugfix0002_fix banded_tc7549
+https://github.com/uBLAS/ublas/tree/ublas_bugfix0002_fix_banded_tc7549
