@@ -26,6 +26,8 @@ Those instructions apply only to core uBlas developers and is a facility to get 
 ```
 # First create an upstream remote:
 git remote add ublas_upstream https://github.com/boostorg/ublas
+#make sure you are in master:
+git checkout master
 # Fetch from upstream to master:
 git fetch ublas_upstream
 # Merge to master:
