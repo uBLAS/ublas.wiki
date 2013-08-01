@@ -5,7 +5,7 @@ This is the uBLAS development wiki that is used for exchange of ideas, developme
 Guidelines:
 ===
 
-Compiling the benchmarks and unit tests:
+Compiling the unit tests:
 ---
 
 ```bash
