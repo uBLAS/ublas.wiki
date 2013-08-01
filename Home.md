@@ -22,7 +22,7 @@ b2 include=../include
 ```
 Fetching from upstream (boostorg/uBLAS):
 ---
-Those instructions apply only to core uBlas developers and is a facility to get any changes that might happen ( that shouldn't) on the boostorg/ublas repo.
+Those instructions apply only to core uBlas developers and is a facility to fetch any modifications that might happen ( that shouldn't) on the boostorg/ublas repo.
 ```
 # First create an upstream remote:
 git remote add ublas_upstream https://github.com/boostorg/ublas
