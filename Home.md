@@ -7,6 +7,7 @@ Guidelines:
 
 Compiling and running the unit tests:
 ---
+The following will only download ublas from github. It is advised that you have a recent boost release somewhere in the PATH variable.
 
 ```bash
 git clone https://github.com/boostorg/boost modular-boost 
