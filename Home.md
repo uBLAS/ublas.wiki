@@ -15,7 +15,9 @@ cd modular-boost/libs/numeric
 git clone https://github.com/uBLAS/ublas.git
 cd ../../tools
 git clone https://github.com/boostorg/build.git
-cd build/v2
+cd build
+git checkout develop # Temporary requirement until boost has fully migrated to git
+cd v2
 ./bootstrap.sh
 #copy b2 to a path location
 cd ../../../libs/numeric/ublas/test/
