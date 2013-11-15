@@ -38,6 +38,10 @@ git merge ublas_upstream/master
 ```
 uBLAS resources:
 ---
+Documentation is available at these addresses:
+* the latest official documentation on boost.org: http://www.boost.org/doc/libs/release/libs/numeric/ublas/doc/index.htm
+* the reference API documentation: www.boost.org/doc/libs/release/libs/numeric/ublas/doc/html/
+ 
 Depending on your familiarity with uBLAS you may want to consult the effective uBLAS wiki and Gunter Winkler's examples:
 
 http://www.crystalclearsoftware.com/cgi-bin/boost_wiki/wiki.pl?Effective_UBLAS
