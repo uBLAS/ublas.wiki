@@ -1,6 +1,6 @@
-uBLAS development wiki
+Boost.uBLAS R&D Wiki
 ----
-This is the uBLAS development wiki that is used for exchange of ideas, development management and task planning.
+This is the uBLAS Research and Development Wiki that is used for exchange of ideas, development management and task planning.
 
 Guidelines:
 ===
