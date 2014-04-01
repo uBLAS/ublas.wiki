@@ -7,9 +7,13 @@ git branch -a
 ```bash
 # Checkout (switch) to a branch
 git checkout ublas_sandbox0001_github_playground
+```
+```bash
 # Checkout master
 git checkout master
 ```
+
+
 ```bash
 # View changed files in the working directory
 git status
