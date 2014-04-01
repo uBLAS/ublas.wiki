@@ -68,9 +68,16 @@ git diff
 Invasive:
 
 ```bash
-# To pull (sync) all submodules in modular-boost: (Make sure you are in the modular-boost directory and not in any submodule):
+# To pull (download) all submodules in modular-boost: (Make sure you are in the modular-boost directory and not in any submodule):
 git submodule foreach git pull
 ```
+
+```bash
+# To pull (download) only ublas
+# change directory to .../ublas
+git pull
+```
+
 ```bash
 # Add a file to git tracking
 git add -p <file>
