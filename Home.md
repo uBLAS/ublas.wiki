@@ -20,7 +20,7 @@ git config --global core.autocrlf true
 git clone https://github.com/boostorg/boost modular-boost
 cd modular-boost
 
-# 3. Replace the default git repository with the ublas dev repository:
+# 3. Replace the default submodule with the ublas dev repository:
 # Edit .gitmodules and change:
 # url = ../ublas.git
 # to
