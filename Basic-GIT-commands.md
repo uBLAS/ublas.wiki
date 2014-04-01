@@ -1,4 +1,3 @@
-
 Non invasive:
 ```bash
 # List all branches (remote and local): ublas branches start with ublas_
@@ -20,7 +19,19 @@ git status
 # View changes to tracked files:
 git diff
 ```
+```bash
+# Locally compare changes (trial merge) with ublas_develop most commonly:
+git checkout ublas_develop
+git checkout -b trial_merge
+git merge <BRANCH_NAME>
 
+# Show diff:
+git diff ublas_develop
+
+# Delete the trial_merge branch:
+git checkout ublas_develop
+git branch -D trial_merge
+```
 Invasive:
 
 ```bash
