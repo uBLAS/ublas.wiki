@@ -24,7 +24,7 @@ git status
 git diff
 ```
 ```bash
-# Locally compare changes (trial merge) with ublas_develop most commonly:
+# Locally compare changes (trial merge) for example with ublas_develop branch:
 git checkout ublas_develop
 git checkout -b trial_merge
 git merge <BRANCH_NAME>
