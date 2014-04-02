@@ -42,7 +42,7 @@ git submodule update --init --recursive
 cd libs/numeric/ublas/test
 b2
 ```
-From now on you can work in modular-boost/libs/numeric/ublas using regular git commands
+From now on you can work in modular-boost/libs/numeric/ublas using regular git commands.
 For a list of basic git commands please look at: [[Basic GIT commands]]
 
 Fetching from upstream (boostorg/uBLAS):
