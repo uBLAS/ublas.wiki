@@ -108,5 +108,5 @@ bugfix/ublas00003_xxxx
 
 * [[ublas_bugfix0001_fix_tests]]: Test suite lifting (continuing effort)
 
-* [[ublas_bugfix0002_fix_banded_tc7549]]: Banded matrix layout correction. **COMPLETE** 
+* [[ublas_bugfix0002_fix_banded_tc7549]]: Banded matrix layout correction. **COMPLETED** 
 
