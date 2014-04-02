@@ -92,7 +92,7 @@ bugfix/ublas00003_xxxx
 
 * [[ublas_feature0002_matrix_view]]: Shallow dense matrix view
 
-* ublas_feature0003_directory_structure_update : **DONE** in ublas_develop
+* ublas_feature0003_directory_structure_update : **MERGED** in ublas_develop
 
 * [[ublas_feature0004_fast_matrix_multiplication]]: Fast matrix - matrix multiplication 
 
@@ -108,5 +108,5 @@ bugfix/ublas00003_xxxx
 
 * [[ublas_bugfix0001_fix_tests]]: Test suite lifting (continuing effort)
 
-* [[ublas_bugfix0002_fix_banded_tc7549]]: Banded matrix layout correction.
+* [[ublas_bugfix0002_fix_banded_tc7549]]: Banded matrix layout correction. **COMPLETE** 
 
