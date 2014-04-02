@@ -25,6 +25,9 @@ cd modular-boost
 # url = ../ublas.git
 # to
 # url = https://github.com/uBLAS/ublas.git
+# or in POSIX systems: 
+sed -i 's/url = ..\/ublas.git/url = https:\/\/github.com\/uBLAS\/ublas.git/g' .gitmodules
+
 
 # 4. Sync and clone all the submodules
 git submodule sync
