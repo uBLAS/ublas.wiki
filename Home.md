@@ -106,6 +106,8 @@ bugfix/ublas00003_xxxx
 
 * [[ublas_feature0010_ide_dev_support]]: IDE support for the uBLAS developers
 
+* [[ublas_feature0011_mvrange_interface_t7411]]:Matrix - vector facade as described in https://svn.boost.org/trac/boost/ticket/7411
+
 * [[ublas_bugfix0001_fix_tests]]: Test suite lifting (continuing effort)
 
 * [[ublas_bugfix0002_fix_banded_tc7549]]: Banded matrix layout correction. **COMPLETED** 
