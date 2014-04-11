@@ -2,7 +2,7 @@ A ```vector_view``` is a shallow container that can be used to represent vector 
 
 An example implementation of a sparse view can be found here: https://github.com/uBLAS/ublas/blob/master/include/boost/numeric/ublas/experimental/sparse_view.hpp
 
-See also: [[feature ublas_00003_matrix_view]]
+See also: [[feature ublas_00004_matrix_view]]
 
 Planned interface:
 ----
