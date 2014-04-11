@@ -7,7 +7,7 @@ Guidelines:
 
 Compiling and running the unit tests:
 ---
-The following will download all boost libraries from from github.com/boostorg and will setup a basic system for uBlas development using the github.com/uBLAS/ repository:
+The following will download all boost libraries from github.com/boostorg and will setup a basic system for uBlas development using the github.com/uBLAS/ repository:
 
 ```bash
 # 1. Setup git
