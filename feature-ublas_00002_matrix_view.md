@@ -6,7 +6,7 @@ For example you may have a matrix of vertices, used to plot some surface on Open
 
 An example implementation of a sparse view can be found here: https://github.com/uBLAS/ublas/blob/master/include/boost/numeric/ublas/experimental/sparse_view.hpp
 
-See also: [[feature/ublas_00001_vector_view]]
+See also: [[feature ublas_00001_vector_view]]
 
 Planned interface:
 ----
@@ -22,5 +22,5 @@ for (auto i=0; i!=v.size1(); i++)
 
 Branch source code:
 ----
-https://github.com/uBLAS/ublas/tree/ublas_feature0002_matrix_view
+https://github.com/uBLAS/ublas/tree/feature/ublas_00002_matrix_view
 
