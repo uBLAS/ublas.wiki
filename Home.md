@@ -25,7 +25,7 @@ cd modular-boost
 # url = ../ublas.git
 # to
 # url = https://github.com/uBLAS/ublas.git
-# or in POSIX systems: 
+# or in POSIX systems (or git bash/mingw in windows): 
 sed -i 's/url = ..\/ublas.git/url = https:\/\/github.com\/uBLAS\/ublas.git/g' .gitmodules
 
 
