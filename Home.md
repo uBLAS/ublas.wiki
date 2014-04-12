@@ -34,7 +34,10 @@ git submodule sync
 git submodule update --init --recursive 
 
 # 5. Build boost.build
+# On OS X, Linux:
 ./bootstrap.sh
+# windows:
+bootstrap.bat
 
 # 6. put the b2 executable somewhere in your PATH
 
