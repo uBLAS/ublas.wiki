@@ -43,7 +43,7 @@ bootstrap.bat
 
 # 7. Run the uBlas tests:
 cd libs/numeric/ublas/test
-git checkout ublas_develop # Or any branch you are interested in
+git checkout develop # Or any branch you are interested in
 b2
 ```
 From now on you can work in modular-boost/libs/numeric/ublas using regular git commands.
