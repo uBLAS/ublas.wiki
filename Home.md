@@ -61,7 +61,8 @@ git checkout develop
 git fetch ublas_upstream
 # Merge from upstream (boostorg/ublas) to your local copy of develop:
 git merge ublas_upstream/develop
-# if you want to merge another branch (i.e. master) simply do : git checkout master; git merge ublas_upstream/master
+# if you want to merge another branch (i.e. master) simply do : 
+# git checkout master; git merge ublas_upstream/master
 ```
 uBLAS resources:
 ---
