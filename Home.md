@@ -55,12 +55,12 @@ Those instructions apply only to core uBlas developers and is a facility to fetc
 ```bash
 # First create an upstream remote that points to boostorg/ublas:
 git remote add ublas_upstream https://github.com/boostorg/ublas
-#make sure you are in master:
-git checkout master
+#make sure you are in develop:
+git checkout develop
 # Fetch from upstream (boostorg/ublas) to your local copy:
 git fetch ublas_upstream
-# Merge to from upstream (boostorg/ublas) to your local copy of master:
-git merge ublas_upstream/master
+# Merge to from upstream (boostorg/ublas) to your local copy of develop:
+git merge ublas_upstream/develop
 ```
 uBLAS resources:
 ---
