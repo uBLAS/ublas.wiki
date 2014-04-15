@@ -53,7 +53,7 @@ Fetching from upstream (boostorg/uBLAS):
 ---
 Those instructions apply only to core uBlas developers and is a facility to fetch any modifications that might happen ( that shouldn't) on the boostorg/ublas repo.
 ```bash
-# First create an upstream remote:
+# First create an upstream remote that points to boostorg/ublas:
 git remote add ublas_upstream https://github.com/boostorg/ublas
 #make sure you are in master:
 git checkout master
