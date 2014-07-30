@@ -64,10 +64,11 @@ git merge ublas_upstream/develop
 # if you want to merge another branch (i.e. master) simply do : 
 # git checkout master; git merge ublas_upstream/master
 ```
-
-Sometimes you may need to pull all the rest of boost submodules. In the case cd to the modular-boost folder and execute:
+Syncing with the rest of Boost
+---
+Sometimes you may need to pull the rest of boost. In the case cd to the modular-boost folder and execute:
 ```bash
-# Make sure that we let git overwrite our local copy of .gitmodules
+# Make sure that we let git overwrite the copy of .gitmodules
 git checkout -- .gitmodules
 
 # Pull the entirety of boost
