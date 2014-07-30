@@ -66,7 +66,7 @@ git merge ublas_upstream/develop
 ```
 Syncing with the rest of Boost
 ---
-Sometimes you may need to pull the rest of boost. In the case cd to the modular-boost folder and execute:
+Sometimes you may need to pull the rest of boost in your local copy. In the case cd to the modular-boost folder and execute:
 ```bash
 # Make sure that we let git overwrite the copy of .gitmodules
 git checkout -- .gitmodules
