@@ -66,18 +66,21 @@ git merge ublas_upstream/develop
 ```
 
 Sometimes you may need to pull all the rest of boost submodules. In the case cd to the modular-boost folder and execute:
-```
-# Make sure that we let git erase our local copy of gitmodules
+```bash
+# Make sure that we let git overwrite our local copy of .gitmodules
 git checkout -- .gitmodules
+
 # Pull the entirety of boost
 git pull --recurse-submodules
-# Put Ublas/bulas repo back in
+
+# Put Ublas/ublas repo back in .gitmodules
 sed -i 's/url = ..\/ublas.git/url = https:\/\/github.com\/uBLAS\/ublas.git/g' .gitmodules
 
 #  Sync and clone all the submodules (in case new ones are added)
 git submodule sync
 git submodule update --init --recursive 
 ```
+
 uBLAS resources:
 ---
 Documentation is available at these addresses:
