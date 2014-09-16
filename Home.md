@@ -49,6 +49,16 @@ b2
 From now on you can work in modular-boost/libs/numeric/ublas using regular git commands.
 For a list of basic git commands please look at: [[Basic GIT commands]]
 
+Testing how a merge will behave:
+---
+Very often you will need to test a merge prior to actually merging. To do that you can simulate the merge by creating a local branch that is a copy of the target branch and merge into that. After you have checked that the merge works as expected you can delete the local branch.
+```bash
+# For example let's test a merge into develop
+git checkout develop
+git branch develop_merge_test
+```
+
+
 Fetching from upstream (boostorg/uBLAS):
 ---
 Those instructions apply only to core uBlas developers and is a facility to fetch any modifications that might happen ( that shouldn't) on the boostorg/ublas repo.
