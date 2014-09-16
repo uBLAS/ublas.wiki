@@ -54,8 +54,20 @@ Testing how a merge will behave:
 Very often you will need to test a merge prior to actually merging. To do that you can simulate the merge by creating a local branch that is a copy of the target branch and merge into that. After you have checked that the merge works as expected you can delete the local branch.
 ```bash
 # For example let's test a merge into develop
+
+# First let's clone the target branch:
 git checkout develop
 git branch develop_merge_test
+git checkout develop_merge_test
+# Let's merge 
+git merge feature_my_feature_branch
+
+# Resolve any issues or run tests
+# When you are done you can force delete the local test branch:
+git -d develop_merge_test
+# or force delete:
+git -D develop_merge_test
+
 ```
 
 
