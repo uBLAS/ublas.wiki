@@ -64,9 +64,10 @@ git merge feature_my_feature_branch
 
 # Resolve any issues or run tests
 # When you are done you can force delete the local test branch:
-git -d develop_merge_test
+git checkout develop
+git branch -d develop_merge_test
 # or force delete:
-git -D develop_merge_test
+git branch -D develop_merge_test
 
 ```
 
