@@ -22,5 +22,5 @@ for (auto i=0; i!=v.size1(); i++)
 
 Branch source code:
 ----
-https://github.com/uBLAS/ublas/tree/feature/ublas_00004_matrix_view
+https://github.com/uBLAS/ublas/tree/ublas_feature0002_matrix_view
 
