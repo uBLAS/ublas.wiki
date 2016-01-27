@@ -12,7 +12,7 @@ Planned interface:
 ----
 ```c++
 double *p = ...; // p is a pointer to some array in memory
-ublas::matrix_view<double> M(p, 1000, 1000); // Define a view of 1000 double elements
+ublas::matrix_view<double> M(p, 1000, 1000); // Define a view of 1000x1000 double elements
 
 // Use it like a regular ublas MATRIX:
 for (auto i=0; i!=v.size1(); i++)
