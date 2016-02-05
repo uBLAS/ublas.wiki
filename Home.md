@@ -108,7 +108,7 @@ git submodule update --init --recursive
 uBLAS resources:
 ---
 Documentation is available at these addresses:
-* the latest official documentation on boost.org: http://www.boost.org/doc/libs/release/libs/numeric/ublas/doc/index.htm
+* the latest official documentation on boost.org: http://www.boost.org/doc/libs/release/libs/numeric/ublas/doc/index.html
 * the reference API documentation: www.boost.org/doc/libs/release/libs/numeric/ublas/doc/html/
  
 Depending on your familiarity with uBLAS you may want to consult the effective uBLAS wiki and Gunter Winkler's examples:
